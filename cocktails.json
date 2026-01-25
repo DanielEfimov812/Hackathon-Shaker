@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Margarita",
+        "alcohol": "Tequila",
+        "taste": "sour",
+        "instruction": "Mix 50 ml of tequila, 25 ml of Triple Sec, and 25 ml of fresh lime juice. Shake with ice and strain into a salt-rimmed glass.",
+        "ingredients": [
+            {"name": "Tequila", "type": "Spirit"},
+            {"name": "Triple Sec", "type": "Liqueur"},
+            {"name": "Lime Juice", "type": "Juice"},
+            {"name": "Salt", "type": "Garnish"}
+        ]
+    },
+    {
+        "name": "Mojito",
+        "alcohol": "Rum",
+        "taste": "fresh",
+        "instruction": "Muddle 10 mint leaves with 20 g sugar and 25 ml lime juice in a glass. Add 50 ml white rum, ice, and 100 ml soda water. Stir gently.",
+        "ingredients": [
+            {"name": "Rum", "type": "Spirit"},
+            {"name": "Mint", "type": "Herb"},
+            {"name": "Sugar", "type": "Sweetener"},
+            {"name": "Lime Juice", "type": "Juice"},
+            {"name": "Soda Water", "type": "Mixer"}
+        ]
+    },
+    {
+        "name": "Cosmopolitan",
+        "alcohol": "Vodka",
+        "taste": "sweet-sour",
+        "instruction": "Mix 45 ml vodka, 15 ml Triple Sec, 15 ml lime juice, and 30 ml cranberry juice. Shake with ice and strain into a martini glass.",
+        "ingredients": [
+            {"name": "Vodka", "type": "Spirit"},
+            {"name": "Triple Sec", "type": "Liqueur"},
+            {"name": "Lime Juice", "type": "Juice"},
+            {"name": "Cranberry Juice", "type": "Juice"}
+        ]
+    },
+    {
+        "name": "Old Fashioned",
+        "alcohol": "Bourbon",
+        "taste": "strong",
+        "instruction": "Place 1 sugar cube in a glass, add 2 dashes of Angostura bitters, and a splash of water. Muddle until dissolved. Add 50 ml bourbon and ice, stir gently.",
+        "ingredients": [
+            {"name": "Bourbon", "type": "Spirit"},
+            {"name": "Sugar", "type": "Sweetener"},
+            {"name": "Angostura Bitters", "type": "Bitters"},
+            {"name": "Water", "type": "Mixer"}
+        ]
+    },
+    {
+        "name": "Negroni",
+        "alcohol": "Gin",
+        "taste": "bitter",
+        "instruction": "Mix 30 ml gin, 30 ml Campari, and 30 ml sweet vermouth in a glass with ice. Stir gently and garnish with an orange slice.",
+        "ingredients": [
+            {"name": "Gin", "type": "Spirit"},
+            {"name": "Campari", "type": "Liqueur"},
+            {"name": "Sweet Vermouth", "type": "Vermouth"},
+            {"name": "Orange Slice", "type": "Garnish"}
+        ]
+    },
+    {
+        "name": "Whiskey Sour",
+        "alcohol": "Whiskey",
+        "taste": "sour",
+        "instruction": "Shake 50 ml whiskey, 25 ml lemon juice, 15 ml simple syrup, and ice. Strain into a glass and garnish with a cherry.",
+        "ingredients": [
+            {"name": "Whiskey", "type": "Spirit"},
+            {"name": "Lemon Juice", "type": "Juice"},
+            {"name": "Simple Syrup", "type": "Sweetener"},
+            {"name": "Cherry", "type": "Garnish"}
+        ]
+    },
+    {
+        "name": "Pina Colada",
+        "alcohol": "Rum",
+        "taste": "creamy",
+        "instruction": "Blend 50 ml white rum, 30 ml coconut cream, 90 ml pineapple juice, and ice until smooth. Serve in a hurricane glass and garnish with pineapple slice.",
+        "ingredients": [
+            {"name": "White Rum", "type": "Spirit"},
+            {"name": "Coconut Cream", "type": "Cream"},
+            {"name": "Pineapple Juice", "type": "Juice"},
+            {"name": "Pineapple Slice", "type": "Garnish"}
+        ]
+    },
+    {
+        "name": "Daiquiri",
+        "alcohol": "Rum",
+        "taste": "sour",
+        "instruction": "Shake 50 ml white rum, 25 ml lime juice, and 15 ml simple syrup with ice. Strain into a chilled glass.",
+        "ingredients": [
+            {"name": "White Rum", "type": "Spirit"},
+            {"name": "Lime Juice", "type": "Juice"},
+            {"name": "Simple Syrup", "type": "Sweetener"}
+        ]
+    },
+    {
+        "name": "Martini",
+        "alcohol": "Gin",
+        "taste": "dry",
+        "instruction": "Stir 60 ml gin and 10 ml dry vermouth with ice. Strain into a chilled martini glass and garnish with an olive.",
+        "ingredients": [
+            {"name": "Gin", "type": "Spirit"},
+            {"name": "Dry Vermouth", "type": "Vermouth"},
+            {"name": "Olive", "type": "Garnish"}
+        ]
+    },
+    {
+        "name": "Bloody Mary",
+        "alcohol": "Vodka",
+        "taste": "savory",
+        "instruction": "Mix 50 ml vodka, 100 ml tomato juice, 15 ml lemon juice, 2 dashes Worcestershire sauce, and a pinch of salt and pepper. Stir and serve with celery.",
+        "ingredients": [
+            {"name": "Vodka", "type": "Spirit"},
+            {"name": "Tomato Juice", "type": "Juice"},
+            {"name": "Lemon Juice", "type": "Juice"},
+            {"name": "Worcestershire Sauce", "type": "Sauce"},
+            {"name": "Celery", "type": "Garnish"}
+        ]
+    }
+]

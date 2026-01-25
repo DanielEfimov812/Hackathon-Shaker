@@ -55,8 +55,7 @@ Cocktails can be searched by:
 	•	Gin
 	•	Tequila
 	•	Whiskey
-	•	Non-alcoholic
-	•	🍋 Flavor Profile:
+	•	Flavor Profile:
 	•	Sweet
 	•	Sour
 	•	Sweet and sour
