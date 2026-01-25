@@ -28,8 +28,8 @@ def search_menu():
     while True:
         print("\nSEARCH MENU\n")
         print("1. Serch by ID")
-        print("1. Search by alcohol")
-        print("2. Search by name")
+        print("2. Search by alcohol")
+        print("3. Search by name")
         print("0. Back to main")
 
         choice = input("Your choice: ").strip()
